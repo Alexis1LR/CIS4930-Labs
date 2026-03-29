@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 .venv/
 venv/
 env/
@@ -5,4 +6,9 @@ env/
 .env
 .env.*
 
+=======
+
+.venv/
+>>>>>>> docker-baseline/main
 __pycache__/
+
